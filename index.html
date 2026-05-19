@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker - Meu Progresso</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🌱 Habit Tracker</h1>
+            <p>Pequenas ações, grandes resultados.</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <input type="text" id="habitInput" placeholder="Qual novo hábito você quer cultivar?">
+                <button id="addHabitBtn">Criar Hábito</button>
+            </section>
+
+            <section class="habits-list-section">
+                <div class="section-header">
+                    <h2>Meus Hábitos</h2>
+                    <span id="streakCounter">🔥 0 dias de sequência</span>
+                </div>
+                <ul id="habitsList"></ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>Organizado com Git & GitHub</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
