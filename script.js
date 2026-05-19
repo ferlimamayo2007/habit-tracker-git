@@ -66,4 +66,11 @@ habitInput.addEventListener('keypress', (e) => {
     if (e.key === 'Enter') addHabit();
 });
 
+// Alternar Tema (Dark Mode)
+const themeToggle = document.getElementById('themeToggle');
+themeToggle.addEventListener('click', () => {
+    const isDark = document.body.getAttribute('data-theme') === 'dark';
+    document.body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+});
+
 renderHabits();
