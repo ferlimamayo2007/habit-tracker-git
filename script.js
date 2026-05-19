@@ -10,8 +10,18 @@ function saveHabits() {
     localStorage.setItem('habits', JSON.stringify(habits));
 }
 
+function updateProgress() {
+    const total = habits.length;
+    const completed = habits.filter(h => h.completed).length;
+    const percentage = total === 0 ? 0 : Math.round((completed / total) * 100);
+    
+    document.getElementById('progressBar').style.width = `${percentage}%`;
+    document.getElementById('progressText').textContent = `${percentage}% concluído hoje`;
+}
+
 function renderHabits() {
     habitsList.innerHTML = '';
+    updateProgress();
     habits.forEach((habit, index) => {
         const li = document.createElement('li');
         li.className = `habit-item ${habit.completed ? 'completed' : ''}`;
