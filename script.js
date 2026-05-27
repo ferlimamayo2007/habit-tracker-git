@@ -56,9 +56,11 @@ function toggleHabit(index) {
 }
 
 function deleteHabit(index) {
-    habits.splice(index, 1);
-    saveHabits();
-    renderHabits();
+    if (confirm('Tem certeza que deseja excluir este hábito?')) {
+        habits.splice(index, 1);
+        saveHabits();
+        renderHabits();
+    }
 }
 
 addHabitBtn.addEventListener('click', addHabit);
